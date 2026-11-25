@@ -1,0 +1,852 @@
+# ============================================================
+#  Staffix - menus.yml   ("the plugin skirt")
+#  Everything you see in the menus is editable here:
+#  slot, material, name, lore, glow.  Text is MiniMessage.
+#  Placeholders: {player} {online} {ban} {mute} {frozen} {reports} {alts} ...
+#  Slots: row 0 = 0-8, row 1 = 9-17, ... row 5 = 45-53
+# ============================================================
+
+# Outer layer of every menu
+filler:
+  material: GRAY_STAINED_GLASS_PANE
+  name: " "
+
+common:
+  back:
+    slot: 45
+    material: ARROW
+    name: "<yellow>« Back"
+  close:
+    slot: 49
+    material: BARRIER
+    name: "<red>Close"
+  prev:
+    slot: 48
+    material: SPECTRAL_ARROW
+    name: "<gray>« Previous page"
+  next:
+    slot: 50
+    material: SPECTRAL_ARROW
+    name: "<gray>Next page »"
+  locked:
+    material: BARRIER
+    lore:
+      - ""
+      - "<red>You do not have permission."
+
+# ------------------------------------------------------------
+main:
+  title: "<aqua><bold>Staffix</bold></aqua> <dark_gray>•</dark_gray> <blue>Control Panel</blue>"
+  items:
+    info:
+      slot: 4
+      material: PLAYER_HEAD
+      name: "<aqua><bold>{player}</bold>"
+      lore:
+        - ""
+        - "<gray>Online: <white>{online}"
+        - "<gray>Banned: <white>{ban}"
+        - "<gray>Muted: <white>{mute}"
+        - "<gray>Frozen: <white>{frozen}"
+        - "<gray>Reports: <white>{reports}"
+        - "<gray>Linked accounts: <white>{alts}"
+    alts:
+      slot: 20
+      material: ANVIL
+      name: "<gold><bold>Linked Alts / IPs"
+      lore:
+        - "<gray>See accounts sharing an IP"
+        - "<gray>with this player."
+        - ""
+        - "<yellow>Click to open"
+    freeze:
+      slot: 21
+      material: SOUL_TORCH
+      name: "<aqua><bold>Freeze Player"
+      lore:
+        - "<gray>Locks the player in place and"
+        - "<gray>shows them a frozen title."
+        - ""
+        - "<yellow>Click to freeze"
+    unfreeze:
+      slot: 21
+      material: REDSTONE_TORCH
+      name: "<green><bold>Unfreeze Player"
+      glow: true
+      lore:
+        - "<red>This player is frozen."
+        - ""
+        - "<yellow>Click to unfreeze"
+    ban:
+      slot: 22
+      material: NETHERITE_SWORD
+      name: "<red><bold>Ban Player"
+      lore:
+        - "<gray>Pick an offence and a duration."
+        - ""
+        - "<yellow>Click to open"
+    mute:
+      slot: 23
+      material: NETHERITE_AXE
+      name: "<gold><bold>Mute Player"
+      lore:
+        - "<gray>Pick an offence and a duration."
+        - ""
+        - "<yellow>Click to open"
+    unban:
+      slot: 24
+      material: TOTEM_OF_UNDYING
+      name: "<green><bold>Unban Player"
+      lore:
+        - "<gray>Removes the active ban."
+        - ""
+        - "<yellow>Click to unban"
+    unmute:
+      slot: 29
+      material: SHIELD
+      name: "<green><bold>Unmute Player"
+      lore:
+        - "<gray>Removes the active mute."
+        - ""
+        - "<yellow>Click to unmute"
+    history:
+      slot: 30
+      material: BOOK
+      name: "<yellow><bold>Punishment History"
+      lore:
+        - "<gray>Bans, mutes, unbans and unmutes."
+        - ""
+        - "<yellow>Click to open"
+    snapshots:
+      slot: 31
+      material: CHEST
+      name: "<gold><bold>Inventory Snapshots"
+      lore:
+        - "<gray>Join / Quit / Playing / Death"
+        - "<gray>inventory replicas."
+        - ""
+        - "<yellow>Click to open"
+    deaths:
+      slot: 32
+      material: ENDER_CHEST
+      name: "<dark_purple><bold>Death Snapshots"
+      lore:
+        - "<gray>Inventory + ping, TPS, coords,"
+        - "<gray>reason and combat state at death."
+        - ""
+        - "<yellow>Click to open"
+    liveinv:
+      slot: 33
+      material: BUNDLE
+      name: "<light_purple><bold>Live Inventory"
+      lore:
+        - "<gray>View and edit the player's"
+        - "<gray>current inventory in real time."
+        - ""
+        - "<yellow>Click to open"
+    homes:
+      slot: 39
+      material: OAK_DOOR
+      name: "<green><bold>Player Homes"
+      lore:
+        - "<gray>Runs the homes command"
+        - "<gray>for this player."
+        - ""
+        - "<yellow>Click to open"
+    vault:
+      slot: 41
+      material: SHULKER_BOX
+      name: "<dark_aqua><bold>Player Vault"
+      lore:
+        - "<gray>Runs the vault command"
+        - "<gray>for this player."
+        - ""
+        - "<yellow>Click to open"
+    staffmode:
+      slot: 40
+      material: ENDER_PEARL
+      name: "<dark_green><bold>Teleport (Staff Mode)"
+      lore:
+        - "<gray>Teleport to this player in staff mode:"
+        - "<gray>visible, invulnerable, can fly,"
+        - "<gray>but cannot build, break or fight."
+        - "<gray>Use <white>/staff leave</white> <gray>to go back."
+        - ""
+        - "<yellow>Click to teleport"
+    chatlog:
+      slot: 28
+      material: OAK_SIGN
+      name: "<white><bold>Chat History"
+      lore:
+        - "<gray>Last 50 messages of {player}:"
+        - "<gray>public chat and private messages."
+        - ""
+        - "<yellow>Click to open"
+    cmdlog:
+      slot: 34
+      material: COMMAND_BLOCK
+      name: "<gold><bold>Command History"
+      lore:
+        - "<gray>Last 50 commands used by {player}."
+        - ""
+        - "<yellow>Click to open"
+    transactions:
+      slot: 37
+      material: EMERALD
+      name: "<green><bold>Transactions"
+      lore:
+        - "<gray>Shop, auction house, coinflip,"
+        - "<gray>orders and payments of {player}."
+        - ""
+        - "<yellow>Click to open"
+    spawners:
+      slot: 43
+      material: SPAWNER
+      name: "<dark_purple><bold>Spawner History"
+      lore:
+        - "<gray>Where {player} broke and"
+        - "<gray>placed spawners, and when."
+        - ""
+        - "<yellow>Click to open"
+    warn:
+      slot: 19
+      material: DIAMOND_PICKAXE
+      name: "<yellow><bold>Warn Player"
+      lore:
+        - "<gray>Send {player} a warning."
+        - "<gray>Shows in their history."
+        - ""
+        - "<yellow>Click to choose a reason"
+    kick:
+      slot: 25
+      material: DIAMOND_HOE
+      name: "<red><bold>Kick Player"
+      lore:
+        - "<gray>Remove {player} from the server"
+        - "<gray>with a reason."
+        - ""
+        - "<yellow>Click to choose a reason"
+    reports:
+      slot: 42
+      material: TORCH
+      name: "<gold><bold>Report History"
+      lore:
+        - "<gray>Open reports: <white>{reports}"
+        - "<gray>Total reports: <white>{reports-total}"
+        - ""
+        - "<yellow>Click to open"
+    echest:
+      slot: 38
+      material: ENDER_EYE
+      name: "<dark_purple><bold>Live Ender Chest"
+      lore:
+        - "<gray>View, take from and edit the"
+        - "<gray>player's real ender chest."
+        - ""
+        - "<yellow>Click to open"
+
+# ------------------------------------------------------------
+alts:
+  title: "<gold>Alts <dark_gray>•</dark_gray> <white>{player}"
+  info:
+    slot: 49
+    material: NAME_TAG
+    name: "<gold><bold>Known IPs of {player}"
+  entry:
+    material: PLAYER_HEAD
+    name: "<yellow>{alt}"
+    lore:
+      - "<gray>Status: <white>{status}"
+      - "<gray>Banned: <white>{ban}"
+      - "<gray>Shared IPs: <white>{ips}"
+      - ""
+      - "<yellow>Click to open their panel"
+
+offence-select:
+  ban-title: "<red>Ban <dark_gray>•</dark_gray> <white>{player} <dark_gray>•</dark_gray> <gray>Offence"
+  mute-title: "<gold>Mute <dark_gray>•</dark_gray> <white>{player} <dark_gray>•</dark_gray> <gray>Offence"
+  lore:
+    - "<gray>Previous {type}s for this: <white>{count}"
+    - ""
+    - "<yellow>Click to choose duration"
+
+duration-select:
+  ban-title: "<red>Ban <dark_gray>•</dark_gray> <white>{player} <dark_gray>•</dark_gray> <gray>{offence}"
+  mute-title: "<gold>Mute <dark_gray>•</dark_gray> <white>{player} <dark_gray>•</dark_gray> <gray>{offence}"
+  # Ladder colours, shortest -> longest (index based)
+  materials: [LIME_CONCRETE, YELLOW_CONCRETE, ORANGE_CONCRETE, RED_CONCRETE, PURPLE_CONCRETE, MAGENTA_CONCRETE, BLACK_CONCRETE]
+  perm-material: BEDROCK
+  lore:
+    - "<gray>Offence: <white>{offence}"
+    - "<gray>Duration: <white>{duration}"
+    - "{recommended}"
+    - "<yellow>Click to apply"
+  recommended: "<green>★ Recommended next step"
+
+confirm:
+  title: "<red>Confirm permanent {type}"
+  yes:
+    slot: 11
+    material: LIME_CONCRETE
+    name: "<green><bold>CONFIRM"
+  no:
+    slot: 15
+    material: RED_CONCRETE
+    name: "<red><bold>CANCEL"
+  info:
+    slot: 13
+    material: PAPER
+    name: "<white>{player}"
+
+history:
+  title: "<yellow>History <dark_gray>•</dark_gray> <white>{player}"
+  BAN:
+    slot: 10
+    material: NETHERITE_SWORD
+    name: "<red><bold>Bans"
+    lore: ["<gray>Entries: <white>{count}", "", "<yellow>Click to view"]
+  MUTE:
+    slot: 12
+    material: NETHERITE_AXE
+    name: "<gold><bold>Mutes"
+    lore: ["<gray>Entries: <white>{count}", "", "<yellow>Click to view"]
+  UNBAN:
+    slot: 14
+    material: TOTEM_OF_UNDYING
+    name: "<green><bold>Unbans"
+    lore: ["<gray>Entries: <white>{count}", "", "<yellow>Click to view"]
+  UNMUTE:
+    slot: 16
+    material: SHIELD
+    name: "<green><bold>Unmutes"
+    lore: ["<gray>Entries: <white>{count}", "", "<yellow>Click to view"]
+  WARN:
+    slot: 20
+    material: DIAMOND_PICKAXE
+    name: "<yellow><bold>Warnings"
+    lore: ["<gray>Entries: <white>{count}", "", "<yellow>Click to view"]
+  KICK:
+    slot: 24
+    material: DIAMOND_HOE
+    name: "<red><bold>Kicks"
+    lore: ["<gray>Entries: <white>{count}", "", "<yellow>Click to view"]
+history-list:
+  title: "<yellow>{type} history <dark_gray>•</dark_gray> <white>{player}"
+  entry:
+    material: PAPER
+    name: "<gold>#{id}"
+    lore:
+      - "<gray>Date: <white>{date}"
+      - "<gray>Staff: <white>{staff}"
+      - "<gray>Offence: <white>{offence}"
+      - "<gray>Duration: <white>{duration}"
+      - "<gray>Expires: <white>{expires}"
+
+snapshot-types:
+  title: "<gold>Snapshots <dark_gray>•</dark_gray> <white>{player}"
+  JOIN:
+    slot: 11
+    material: OAK_DOOR
+    name: "<green><bold>On Join"
+    lore: ["<gray>Snapshots: <white>{count}", "", "<yellow>Click to view"]
+  QUIT:
+    slot: 12
+    material: IRON_DOOR
+    name: "<red><bold>On Leave"
+    lore: ["<gray>Snapshots: <white>{count}", "", "<yellow>Click to view"]
+  PERIODIC:
+    slot: 13
+    material: CLOCK
+    name: "<aqua><bold>While Playing"
+    lore: ["<gray>Taken every {interval} minutes", "<gray>Snapshots: <white>{count}", "", "<yellow>Click to view"]
+  DEATH:
+    slot: 14
+    material: ENDER_CHEST
+    name: "<dark_purple><bold>On Death"
+    lore: ["<gray>Snapshots: <white>{count}", "", "<yellow>Click to view"]
+  BACKUP:
+    slot: 15
+    material: WRITABLE_BOOK
+    name: "<white><bold>Backups"
+    lore: ["<gray>Saved automatically before an", "<gray>inventory is cleared or restored", "<gray>Snapshots: <white>{count}", "", "<yellow>Click to view"]
+
+snapshot-list:
+  title: "<gold>{type} snapshots <dark_gray>•</dark_gray> <white>{player}"
+  materials:
+    JOIN: OAK_DOOR
+    QUIT: IRON_DOOR
+    PERIODIC: CLOCK
+    DEATH: ENDER_CHEST
+    BACKUP: WRITABLE_BOOK
+snapshot-view:
+  title: "<gold>{type} <dark_gray>•</dark_gray> <white>{player} <dark_gray>•</dark_gray> <gray>{date}"
+  info:
+    slot: 49
+    material: BOOK
+    name: "<gold><bold>Snapshot details"
+  restore:
+    slot: 51
+    material: LIME_DYE
+    name: "<green><bold>Restore to player"
+    lore:
+      - "<gray>Give {player} this inventory back."
+      - "<gray>Replaces their current inventory."
+      - "<gray>The current one is saved as a backup."
+      - ""
+      - "<yellow>Click to restore"
+
+liveinv:
+  title: "<light_purple>Live <dark_gray>•</dark_gray> <white>{player}"
+  info:
+    slot: 49
+    material: BOOK
+    name: "<light_purple><bold>Live inventory of {player}"
+    lore:
+      - "<gray>Changes apply instantly."
+      - "<gray>Bottom-left = armor + offhand."
+  clear:
+    slot: 51
+    material: LAVA_BUCKET
+    name: "<red><bold>Clear Inventory"
+    lore:
+      - "<gray>Removes everything, armor included."
+      - "<gray>A backup snapshot is saved first."
+      - ""
+      - "<yellow>Click to clear"
+  enderchest:
+    slot: 47
+    material: ENDER_CHEST
+    name: "<dark_purple><bold>Ender Chest"
+    lore:
+      - "<gray>Open this player's ender chest."
+      - ""
+      - "<yellow>Click to open"
+
+enderchest:
+  title: "<dark_purple>Ender Chest <dark_gray>•</dark_gray> <white>{player}"
+  info:
+    slot: 31
+    material: BOOK
+    name: "<dark_purple><bold>Live ender chest of {player}"
+    lore:
+      - "<gray>Changes apply instantly."
+  clear:
+    slot: 33
+    material: LAVA_BUCKET
+    name: "<red><bold>Clear Ender Chest"
+    lore:
+      - "<gray>Removes everything inside."
+      - ""
+      - "<yellow>Click to clear"
+
+confirm-clear:
+  title: "<red>Confirm clear"
+confirm-restore:
+  title: "<green>Confirm restore"
+
+# ------------------------------------------------------------
+#  /reports   (placeholders: {id} {player} {reporter} {reason} {date} {status} {reviewer} {reviewed} {remaining})
+# ------------------------------------------------------------
+reports:
+  title: "<red><bold>Reports <dark_gray>•</dark_gray> <white>{open} open"
+  entry-open:
+    material: PLAYER_HEAD
+    name: "<yellow><bold>{player} <dark_gray>#{id}"
+    lore:
+      - ""
+      - "<gray>Reported by: <white>{reporter}"
+      - "<gray>Reason: <white>{reason}"
+      - "<gray>Date: <white>{date}"
+      - ""
+      - "<yellow>Click to review"
+  entry-resolved:
+    material: LIME_DYE
+    name: "<green><bold>Resolved <dark_gray>• <white>{player} <dark_gray>#{id}"
+    lore:
+      - ""
+      - "<gray>Reported by: <white>{reporter}"
+      - "<gray>Reason: <white>{reason}"
+      - "<gray>Reviewed by: <white>{reviewer}"
+      - "<gray>Disappears in: <white>{remaining}"
+  entry-denied:
+    material: RED_DYE
+    name: "<red><bold>Denied <dark_gray>• <white>{player} <dark_gray>#{id}"
+    lore:
+      - ""
+      - "<gray>Reported by: <white>{reporter}"
+      - "<gray>Reason: <white>{reason}"
+      - "<gray>Reviewed by: <white>{reviewer}"
+      - "<gray>Disappears in: <white>{remaining}"
+  empty:
+    slot: 22
+    material: BOOK
+    name: "<gray>No reports"
+
+report-review:
+  title: "<red>Report <dark_gray>•</dark_gray> <white>{player} <dark_gray>#{id}"
+  info:
+    slot: 13
+    material: PLAYER_HEAD
+    name: "<yellow><bold>{player} <dark_gray>#{id}"
+    lore:
+      - ""
+      - "<gray>Reported by: <white>{reporter}"
+      - "<gray>Reason: <white>{reason}"
+      - "<gray>Date: <white>{date}"
+  resolve:
+    slot: 11
+    material: GREEN_CONCRETE
+    name: "<green><bold>Report resolved"
+    lore:
+      - "<gray>Action was taken."
+      - "<gray>Hidden from /reports after an hour."
+      - ""
+      - "<yellow>Click to confirm"
+  deny:
+    slot: 15
+    material: RED_CONCRETE
+    name: "<red><bold>Report denied"
+    lore:
+      - "<gray>Nothing to act on."
+      - "<gray>Hidden from /reports after an hour."
+      - ""
+      - "<yellow>Click to confirm"
+
+report-history:
+  title: "<gold>Reports <dark_gray>•</dark_gray> <white>{player}"
+  entry-open:
+    material: PAPER
+    name: "<yellow><bold>Open <dark_gray>#{id}"
+    lore:
+      - ""
+      - "<gray>Reported by: <white>{reporter}"
+      - "<gray>Reason: <white>{reason}"
+      - "<gray>Date: <white>{date}"
+      - ""
+      - "<gray>Waiting in <white>/reports"
+  entry-resolved:
+    material: LIME_DYE
+    name: "<green><bold>Resolved <dark_gray>#{id}"
+    lore:
+      - ""
+      - "<gray>Reported by: <white>{reporter}"
+      - "<gray>Reason: <white>{reason}"
+      - "<gray>Date: <white>{date}"
+      - "<gray>Reviewed by: <white>{reviewer}"
+      - "<gray>Reviewed: <white>{reviewed}"
+  entry-denied:
+    material: RED_DYE
+    name: "<red><bold>Denied <dark_gray>#{id}"
+    lore:
+      - ""
+      - "<gray>Reported by: <white>{reporter}"
+      - "<gray>Reason: <white>{reason}"
+      - "<gray>Date: <white>{date}"
+      - "<gray>Reviewed by: <white>{reviewer}"
+      - "<gray>Reviewed: <white>{reviewed}"
+  empty:
+    slot: 22
+    material: BOOK
+    name: "<gray>No reports on this player"
+
+# ------------------------------------------------------------
+#  /staff manage  (operators only)  -  roles and hierarchy
+# ------------------------------------------------------------
+roles:
+  title: "<gold><bold>Staff Roles <dark_gray>•</dark_gray> <gray>top-left = highest"
+  empty:
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    name: "<gray>Empty slot <dark_gray>#{slot}"
+    lore:
+      - "<yellow>Click to add a role here"
+  empty-move:
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    name: "<green>Move the selected role here <dark_gray>#{slot}"
+  entry:
+    name: "<gold><bold>{role}"
+    lore:
+      - "<gray>Rank: <white>#{rank}"
+      - "<gray>Commands: <white>{commands}"
+      - "<gray>Members: <white>{members}"
+      - ""
+      - "<yellow>Click to edit"
+      - "<yellow>Shift-click to move"
+  picked: "<green>▶ Selected - click any slot to place it"
+  info:
+    slot: 47
+    material: BOOK
+    name: "<aqua><bold>How hierarchy works"
+    lore:
+      - "<gray>The chest is the ladder: slot 1 (top-left)"
+      - "<gray>is the highest role, then left to right."
+      - "<gray>Staff can only punish staff in a lower role."
+      - ""
+      - "<gray>Click an empty slot to add a role."
+      - "<gray>Shift-click a role, then click a slot to move it."
+  leaderboard:
+    slot: 51
+    material: GOLD_INGOT
+    name: "<gold><bold>Staff Leaderboard"
+    lore:
+      - "<gray>Weekly points. Resets in <white>{time}"
+      - ""
+      - "<yellow>Click to open"
+
+role:
+  title: "<gold>Role <dark_gray>•</dark_gray> <white>{role}"
+  info:
+    slot: 4
+    material: NAME_TAG
+    name: "<gold><bold>{role}"
+    lore:
+      - "<gray>Rank: <white>#{rank} <gray>(slot {slot})"
+      - "<gray>Commands: <white>{commands}"
+      - "<gray>Members: <white>{members}"
+  commands:
+    slot: 11
+    material: COMMAND_BLOCK
+    name: "<green><bold>Commands"
+    lore:
+      - "<gray>Choose what this role can use"
+      - "<gray>and see in the /punish panel."
+      - "<gray>Enabled: <white>{commands}"
+      - ""
+      - "<yellow>Click to edit"
+  members:
+    slot: 13
+    material: PLAYER_HEAD
+    name: "<aqua><bold>Members"
+    lore:
+      - "<gray>Players in this role: <white>{members}"
+      - ""
+      - "<yellow>Click to manage"
+  rename:
+    slot: 15
+    material: WRITABLE_BOOK
+    name: "<yellow><bold>Rename"
+    lore:
+      - "<gray>Type a new name in chat."
+      - ""
+      - "<yellow>Click to rename"
+  remove:
+    slot: 22
+    material: LAVA_BUCKET
+    name: "<red><bold>Remove staff role"
+    lore:
+      - "<gray>Deletes this role. Its members"
+      - "<gray>lose the permissions it gave."
+      - ""
+      - "<yellow>Click to remove"
+  remove-confirm:
+    material: TNT
+    name: "<dark_red><bold>CLICK AGAIN TO CONFIRM"
+    lore:
+      - "<red>Removes {role} for good."
+
+role-commands:
+  title: "<green>Commands <dark_gray>•</dark_gray> <white>{role}"
+  on: "<green>Enabled <gray>- click to remove"
+  off: "<red>Disabled <gray>- click to add"
+  enable-all:
+    slot: 47
+    material: LIME_DYE
+    name: "<green><bold>Enable all"
+  disable-all:
+    slot: 51
+    material: RED_DYE
+    name: "<red><bold>Disable all"
+
+role-members:
+  title: "<aqua>Members <dark_gray>•</dark_gray> <white>{role}"
+  entry:
+    material: PLAYER_HEAD
+    name: "<aqua><bold>{player}"
+    lore:
+      - "<gray>Online: <white>{online}"
+      - ""
+      - "<yellow>Click to remove from {role}"
+  add:
+    slot: 47
+    material: LIME_DYE
+    name: "<green><bold>Add a player"
+    lore:
+      - "<gray>Type their name in chat."
+      - "<gray>A player can only have one role."
+  member:
+    material: PLAYER_HEAD
+    name: "<aqua><bold>{player}"
+    lore:
+      - "<gray>Online: <white>{online}"
+      - ""
+      - "<yellow>Click to manage {player}"
+      - "<gray>Promote, demote, remove, logs"
+  settings:
+    slot: 51
+    material: COMMAND_BLOCK
+    name: "<gold><bold>Role settings"
+    lore:
+      - "<gray>Commands, rename, remove {role}."
+      - ""
+      - "<yellow>Click to open"
+
+reason:
+  title: "<gold>{action} <dark_gray>•</dark_gray> <white>{player}"
+  entry:
+    material: PAPER
+    name: "<yellow>{reason}"
+    lore:
+      - "<yellow>Click to {action}"
+  custom:
+    slot: 22
+    material: NAME_TAG
+    name: "<aqua><bold>Custom reason"
+    lore:
+      - "<gray>Type your own reason in chat."
+
+# ------------------------------------------------------------
+#  Staff member (opened from a role's member list in /staff manage)
+# ------------------------------------------------------------
+member:
+  title: "<aqua>{player} <dark_gray>•</dark_gray> <white>{role}"
+  info:
+    slot: 4
+    material: PLAYER_HEAD
+    name: "<aqua><bold>{player}"
+    lore:
+      - "<gray>Role: <white>{role} <gray>(rank #{rank})"
+      - "<gray>Online: <white>{online}"
+      - "<gray>This week: <white>{points} pts <gray>({week-punishments} punishments)"
+      - "<gray>All-time punishments: <white>{alltime}"
+  promote:
+    slot: 11
+    material: EMERALD
+    name: "<green><bold>Promote"
+    lore:
+      - "<gray>Move {player} one rank up."
+      - ""
+      - "<yellow>Click to promote"
+  demote:
+    slot: 13
+    material: REDSTONE
+    name: "<gold><bold>Demote"
+    lore:
+      - "<gray>Move {player} one rank down."
+      - ""
+      - "<yellow>Click to demote"
+  remove:
+    slot: 15
+    material: BARRIER
+    name: "<red><bold>Remove from staff"
+    lore:
+      - "<gray>{player} loses {role} and"
+      - "<gray>everything it gave."
+      - ""
+      - "<yellow>Click to remove"
+  staff-log:
+    slot: 20
+    material: WRITABLE_BOOK
+    name: "<yellow><bold>Staff logs"
+    lore:
+      - "<gray>Bans, mutes, warns, kicks, freezes,"
+      - "<gray>report reviews and role changes."
+      - ""
+      - "<yellow>Click to open"
+  commands:
+    slot: 24
+    material: COMMAND_BLOCK
+    name: "<gold><bold>Commands used"
+    lore:
+      - "<gray>Their 50 most recent commands."
+      - ""
+      - "<yellow>Click to open"
+
+logs:
+  chat:
+    title: "<white>Chat <dark_gray>•</dark_gray> {player}"
+  commands:
+    title: "<gold>Commands <dark_gray>•</dark_gray> {player}"
+  transactions:
+    title: "<green>Transactions <dark_gray>•</dark_gray> {player}"
+  spawners:
+    title: "<dark_purple>Spawners <dark_gray>•</dark_gray> {player}"
+  staff:
+    title: "<yellow>Staff logs <dark_gray>•</dark_gray> {player}"
+  feed:
+    title: "<gold>Staff activity <dark_gray>•</dark_gray> <white>latest 90"
+  empty:
+    material: BOOK
+    name: "<gray>Nothing recorded yet"
+
+# ------------------------------------------------------------
+#  /stafftop  -  weekly staff leaderboard
+#  placeholders: {rank} {player} {points} {punishments} {bans} {mutes} {warns} {kicks} {alltime}
+# ------------------------------------------------------------
+leaderboard:
+  title: "<gold><bold>Staff Leaderboard <dark_gray>•</dark_gray> <gray>this week"
+  title-last: "<gold><bold>Staff Leaderboard <dark_gray>•</dark_gray> <gray>last week"
+  first:
+    material: PLAYER_HEAD
+    name: "<gold><bold>#1 <white>{player}"
+    lore:
+      - "<gray>Points: <white>{points}"
+      - "<gray>Punishments: <white>{punishments}"
+      - "<gray>Bans {bans} <dark_gray>•</dark_gray> Mutes {mutes} <dark_gray>•</dark_gray> Warns {warns} <dark_gray>•</dark_gray> Kicks {kicks}"
+      - "<gray>All-time punishments: <white>{alltime}"
+  second:
+    material: PLAYER_HEAD
+    name: "<gray><bold>#2 <white>{player}"
+    lore:
+      - "<gray>Points: <white>{points}"
+      - "<gray>Punishments: <white>{punishments}"
+      - "<gray>Bans {bans} <dark_gray>•</dark_gray> Mutes {mutes} <dark_gray>•</dark_gray> Warns {warns} <dark_gray>•</dark_gray> Kicks {kicks}"
+      - "<gray>All-time punishments: <white>{alltime}"
+  third:
+    material: PLAYER_HEAD
+    name: "<#cd7f32><bold>#3 <white>{player}"
+    lore:
+      - "<gray>Points: <white>{points}"
+      - "<gray>Punishments: <white>{punishments}"
+      - "<gray>Bans {bans} <dark_gray>•</dark_gray> Mutes {mutes} <dark_gray>•</dark_gray> Warns {warns} <dark_gray>•</dark_gray> Kicks {kicks}"
+      - "<gray>All-time punishments: <white>{alltime}"
+  entry:
+    material: PLAYER_HEAD
+    name: "<yellow>#{rank} <white>{player}"
+    lore:
+      - "<gray>Points: <white>{points}"
+      - "<gray>Punishments: <white>{punishments}"
+      - "<gray>Bans {bans} <dark_gray>•</dark_gray> Mutes {mutes} <dark_gray>•</dark_gray> Warns {warns} <dark_gray>•</dark_gray> Kicks {kicks}"
+      - "<gray>All-time punishments: <white>{alltime}"
+  empty:
+    material: BOOK
+    name: "<gray>Nobody has points yet"
+  info:
+    slot: 47
+    material: CLOCK
+    name: "<aqua><bold>How it works"
+    lore:
+      - "<gray>{points} points for every ban, mute,"
+      - "<gray>warn or kick."
+      - "<gray>Points and the board reset in <white>{time}"
+  info-last:
+    slot: 47
+    material: CLOCK
+    name: "<aqua><bold>Last week"
+    lore:
+      - "<gray>Final standings of the week that"
+      - "<gray>ended <white>{ended}"
+  show-last:
+    slot: 51
+    material: ARROW
+    name: "<yellow><bold>Show last week"
+  show-current:
+    slot: 51
+    material: ARROW
+    name: "<yellow><bold>Show this week"
+  feed:
+    slot: 53
+    material: WRITABLE_BOOK
+    name: "<gold><bold>Staff activity feed"
+    lore:
+      - "<gray>The latest 90 staff actions."
+      - ""
+      - "<yellow>Click to open"
